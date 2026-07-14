@@ -18,3 +18,4 @@ A simple Python Expense Tracker built using Tkinter, SQLite, and Matplotlib.
 ## How to Run
 
 1. Install matplotlib
+2. Run the GUI
